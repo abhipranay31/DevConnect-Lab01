@@ -43,4 +43,4 @@ Both responses include the writable fields plus server-managed id, createdAt and
 
 Run `sh mvnw clean package && python3 verify.py` with Python 3.9+. The script starts a separate server on a free port with a temporary file database, creates developers and a project, checks lists, IDs, PUT, PATCH preservation, JSON fields, matching and empty searches, ownership, membership, 404 and 409 responses and reads both records after restart.
 
-Static checks covered the Maven XML, wrapper shell syntax and Python syntax. Runtime verification pending because Maven downloads were unavailable in the editing environment.
+Static checks covered the Maven XML, wrapper shell syntax and Python syntax. [GitHub Actions run 1](https://github.com/abhipranay31/DevConnect-Lab01/actions/runs/49578977351) passed the Java 21 Maven build, application context test, HTTP checks and restart checks on file-backed H2. Optional PostgreSQL configuration was not tested.
